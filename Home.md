@@ -17,25 +17,13 @@ _Retcon HTML_ uses [DOMDocument](http://php.net/manual/en/class.domdocument.php)
 All methods, however, can also be called as template methods:
 
 ```twig
-{{ craft.retconHtml.transform( entry.body, 'someImageTransform' ) }}
-```
-
-...or through the Retcon HTML service, if you ever want to use it in your PHP:
-
-```php
-<?php echo craft()->retconHtml->transform( $entry->body, 'someImageTransform' ); ?>
+{{ craft.retcon.transform( entry.body, 'someImageTransform' ) }}
 ```
 
 If you prefer, Retcon also includes a "catch-all" filter, taking the filter name as its first argument:
 
 ```twig
 {{ entry.body | retcon( 'transform', 'someImageTransform' ) }}
-```
-```twig
-{{ craft.retconHtml.retcon( entry.body, 'transform', 'someImageTransform' ) }}
-```
-```php
-<?php echo craft()->retconHtml->retcon( $entry->body, 'transform', 'someImageTransform' ); ?>
 ```
 
 And finally, you'll also be able to apply several operations in one go (for a _theoretical_ performance gain). Each index in the operation array will be either a String value (filter name) if there are no arguments, or an array of arguments (where the filter name should be the first index).
@@ -47,22 +35,6 @@ And finally, you'll also be able to apply several operations in one go (for a _t
     [ 'attr', '.foo', { 'class' : 'bar' } ]
 ] ) }}
 ```
-```twig
-{{ craft.retconHtml.retcon( entry.body, [
-    [ 'transform', 'someImageTransform' ],
-    'lazy',
-    [ 'attr', '.foo', { 'class' : 'bar' } ]
-] ) }}
-```
-```php
-<?php
-echo craft()->retconHtml->retcon( $entry->body, array(
-    array( 'transform', 'someImageTransform' ),
-    'lazy',
-    array( 'attr', '.foo', array( 'class' => 'bar' ) ),
-) );
-?>
-````
 
 ### Methods
 
@@ -111,6 +83,3 @@ By default, Retcon HTML will store any transformed images to a subfolder below t
 
 ##### Base transform URL
 Self explanatory.
-
-##### Encoding
-HTML output will be encoded to **UTF-8** by default, but you can set the encoding to be anything you want.
