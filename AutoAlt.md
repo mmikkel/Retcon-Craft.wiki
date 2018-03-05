@@ -10,7 +10,7 @@ _Without parameters (default options)_
 {{ entry.body | retcon( 'autoAlt' ) }}
 ```
 ```twig
-{{ craft.retconHtml.autoAlt( entry.body ) }}
+{{ craft.retcon.autoAlt( entry.body ) }}
 ```
 
 _With overwrite set to `true`_
