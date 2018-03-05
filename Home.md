@@ -38,40 +38,40 @@ And finally, you'll also be able to apply several operations in one go (for a _t
 
 ### Methods
 
-**[transform](https://github.com/mmikkel/RetconHTML-Craft/wiki/Transform)**  
+**[transform](https://github.com/mmikkel/Retcon-Craft/wiki/Transform)**  
 Apply a named or inline image transform to all images
 
-**[srcset](https://github.com/mmikkel/RetconHTML-Craft/wiki/srcset)**  
+**[srcset](https://github.com/mmikkel/Retcon-Craft/wiki/srcset)**  
 Apply an array of named or inline image transform to all images for responsive image support
 
-**[lazy](https://github.com/mmikkel/RetconHTML-Craft/wiki/Lazy)**  
+**[lazy](https://github.com/mmikkel/Retcon-Craft/wiki/Lazy)**  
 Replaces the _src_ attribute of image tags with a transparent, 1x1 px base64 encoded gif, retaining the original source in a data attribute
 
-**[autoAlt](https://github.com/mmikkel/RetconHTML-Craft/wiki/AutoAlt)**  
+**[autoAlt](https://github.com/mmikkel/Retcon-Craft/wiki/AutoAlt)**  
 Adds filename as alternative text for images missing alt tags 
 
-**[attr](https://github.com/mmikkel/RetconHTML-Craft/wiki/Attr)**  
+**[attr](https://github.com/mmikkel/Retcon-Craft/wiki/Attr)**  
 Adds and/or replaces a set of attributes and attribute values – e.g. `class`. Can be used to remove inline styles.
 
-**[renameAttr](https://github.com/mmikkel/RetconHTML-Craft/wiki/renameAttr)**  
+**[renameAttr](https://github.com/mmikkel/Retcon-Craft/wiki/renameAttr)**  
 Renames HTML attributes, retaining attribute values  
 
-**[wrap](https://github.com/mmikkel/RetconHTML-Craft/wiki/Wrap)**  
+**[wrap](https://github.com/mmikkel/Retcon-Craft/wiki/Wrap)**  
 Wraps stuff in other stuff
 
-**[unwrap](https://github.com/mmikkel/RetconHTML-Craft/wiki/Unwrap)**  
+**[unwrap](https://github.com/mmikkel/Retcon-Craft/wiki/Unwrap)**  
 Removes parent node, retaining all children
 
-**[remove](https://github.com/mmikkel/RetconHTML-Craft/wiki/Remove)**  
+**[remove](https://github.com/mmikkel/Retcon-Craft/wiki/Remove)**  
 Removes all elements matching the given selector(s)
 
-**[only](https://github.com/mmikkel/RetconHTML-Craft/wiki/Only)**  
+**[only](https://github.com/mmikkel/Retcon-Craft/wiki/Only)**  
 Removes everything but the elements matching the given selector(s)
 
-**[change](https://github.com/mmikkel/RetconHTML-Craft/wiki/Change)**  
+**[change](https://github.com/mmikkel/Retcon-Craft/wiki/Change)**  
 Changes tag type
 
-**[inject](https://github.com/mmikkel/RetconHTML-Craft/wiki/Inject)**  
+**[inject](https://github.com/mmikkel/Retcon-Craft/wiki/Inject)**  
 Inject strings or HTML  
 
 ***
