@@ -74,6 +74,9 @@ Changes tag type
 **[inject](https://github.com/mmikkel/Retcon-Craft/wiki/Inject)**  
 Inject strings or HTML  
 
+**[removeEmpty](https://github.com/mmikkel/Retcon-Craft/wiki/removeEmpty)**  
+Remove empty nodes
+
 ***
 
 #### Settings
