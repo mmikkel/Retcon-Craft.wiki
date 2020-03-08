@@ -16,7 +16,6 @@ Remove empty paragraphs, including `<br/>` tags
 ```twig
 {{ entry.body | retconRemoveEmpty('p', true) }}
 ```
-```
 
 ## Parameters
 
