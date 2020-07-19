@@ -81,8 +81,4 @@ Remove empty nodes
 
 #### Settings
 
-##### Base transform path
-By default, Retcon will store any transformed images to a subfolder below the original image (identical to Craft's behaviour when applying transforms to an AssetFileModel). If you want to store transforms somewhere else, you can set a different base path here. Make sure that the folder is writable!
-
-##### Base transform URL
-Self explanatory.
+To configure Retcon, copy [this file](https://github.com/mmikkel/Retcon-Craft/blob/master/src/config.php) to your `config` folder, and rename it to `retcon.php`.
