@@ -4,7 +4,7 @@ Please note that this is a fairly simple implementation of srcset, and only the 
 
 Also note that the srcset spec is not supported in all browsers. Retcon doesn't queue up any polyfills, so you're free to use whatever you want to ensure support in older browsers – I recommend [Picturefill](http://scottjehl.github.io/picturefill/).  
 
-**If you have the excellent [Imager plugin](https://github.com/aelvan/Imager-Craft) by [@aelvan](https://github.com/aelvan) installed, Retcon will use that to transform your images (unless you for some reason don't want that, in which case you can turn it off in Retcon's settings.**
+**If you have the excellent [Imager plugin](https://github.com/aelvan/Imager-Craft) by [@aelvan](https://github.com/aelvan) installed (or its successor, [Imager X](https://github.com/spacecatninja/craft-imager-x)), Retcon will use that to transform your images (unless you for some reason don't want that, in which case you can turn it off in Retcon's settings.**
 
 _If you don't use Imager, please note that Retcon will **not** transform external images (Imager will, though!)._  
 
@@ -45,6 +45,7 @@ Also, see the docs for the [`retconTransform`](https://github.com/mmikkel/Retcon
         {width: 480},
         {width: 768}
     ],
+    'img',
     '(min-width: 40em) 80vw, 100vw'
 ) }}
 ```
@@ -59,6 +60,7 @@ To replace the original `src` attribute with a base64 encoded SVG, pass `true` f
         {width: 480},
         {width: 768}
     ],
+    'img',
     '(min-width: 40em) 80vw, 100vw',
     true
 ) }}
@@ -75,6 +77,7 @@ If you want to lazy load your srcset images, you'll have to jump through some ho
         {width: 480},
         {width: 768}
     ],
+    'img',
     'auto',
     true
 )|retconRenameAttr('img', {
@@ -87,14 +90,17 @@ If you want to lazy load your srcset images, you'll have to jump through some ho
 
 ## Parameters
 
-**@transforms** Array  
+**@transforms** array  
 Array containing named (string) or inline (object) transforms  
 
-**@sizes** String  
-The string that should be added to the `<img>` tag's `sizes` attribute (optional)  
+**@selector** string|string[]  
+String value or array of string values (optional, defaults to `'img'`)  
 
-**@base64src** Boolean  
-Set to `false` to prevent Retcon from replacing the `src` attribute with a base64 encoded string  
+**@sizes** string   
+The string that should be added to the `<img>` tag's `sizes` attribute (optional, defaults to `100vw`)  
+
+**@base64src** boolean  
+Set to `false` to prevent Retcon from replacing the `src` attribute with a base64 encoded string (defaults to `true`)  
 
 ### Resources
 
