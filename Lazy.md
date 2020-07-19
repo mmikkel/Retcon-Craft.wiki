@@ -17,12 +17,15 @@ _Without parameters (default options)_
 
 _With custom class and data attribute names_
 ```twig
-{{ entry.body | retconLazy( 'myLazyClass', 'orgsrc' ) }}
+{{ entry.body | retconLazy( 'img', 'myLazyClass', 'orgsrc' ) }}
 ```
 
 ## Parameters
 
-**@className** String  
+**@selector** string|string[]
+String value or array of string values. _Optional, default_ `"img"`  
+
+**@className** string
 _Optional, default_ `"lazy"`
 
 **@attributeName** String  
