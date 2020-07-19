@@ -22,7 +22,7 @@ _With custom class and data attribute names_
 
 ## Parameters
 
-**@selector** string|string[]
+**@selector** string|string[]  
 String value or array of string values. _Optional, default_ `"img"`  
 
 **@className** string
