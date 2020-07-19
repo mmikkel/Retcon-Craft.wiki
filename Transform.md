@@ -35,8 +35,11 @@ Output: `<img src="/uploads/images/_someTransform/image.jpg />`
 
 ## Parameters
 
-**@transform** Mixed  
-_Handle for named transform (String), or Array containing transform properties_
+**@transform** mixed  
+_Handle for named transform (String), or Array containing transform properties_  
+
+**@selector** string|string[]  
+String value or array of string values. _Optional, default_ `"img"`  
 
 ## Result
 The transformed is applied to all (local) images; the transformed version is stored in the same folder as the original, under a subfolder named after the transform handle or a concatenation of transform properties (unless a different base path for transforms is set in the plugin's settings).
