@@ -28,7 +28,7 @@ String value or array of string values. _Optional, default_ `"img"`
 **@className** string
 _Optional, default_ `"lazy"`
 
-**@attributeName** String  
+**@attributeName** string  
 _Optional, default_ `"original"`
 
 ## Tips
