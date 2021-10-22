@@ -1,6 +1,6 @@
 The `transform` filter can be used to bulk transform any `<img>` tag inside HTML content. The filter accepts both inline and named transforms.  
 
-**If you have the excellent [Imager plugin](https://github.com/spacecatninja/craft-imager-x) by [@spacecatninja](https://github.com/spacecatninja) installed, Retcon will use that to apply the transform (unless you for some reason don't want that, in which case you can turn it off in Retcon's settings.**
+**If you have the excellent [Imager plugin](https://github.com/aelvan/Imager-Craft) by [@aelvan](https://github.com/aelvan) installed (or its successor, [Imager X](https://github.com/spacecatninja/craft-imager-x)), Retcon will use that to apply the transform (unless you for some reason don't want that, in which case you can turn it off in Retcon's settings.**
 
 _If you don't use Imager, please note that Retcon will _not_ transform external images (Imager will, though!)._
 
