@@ -51,7 +51,7 @@ Also, see the docs for the [`retconTransform`](https://github.com/mmikkel/Retcon
 ```
 
 **Enabling the base64 encoded src attribute**  
-To replace the original `src` attribute with a base64 encoded SVG, pass `true` for the third parameter:  
+To replace the original `src` attribute with a base64 encoded SVG, pass `true` for the fourth parameter:  
 
 ```twig
 {{ entry.body|retconSrcset(
@@ -63,6 +63,24 @@ To replace the original `src` attribute with a base64 encoded SVG, pass `true` f
     'img',
     '(min-width: 40em) 80vw, 100vw',
     true
+) }}
+```
+
+**Overriding Imager transform defaults and config**  
+You can set Imager transform defaults and config overrides using the fifth and sixth parameters:  
+
+```twig
+{{ entry.body|retconSrcset(
+    [
+        {width: 375},
+        {width: 480},
+        {width: 768}
+    ],
+    'img',
+    '(min-width: 40em) 80vw, 100vw',
+    true,
+    { ratio: 16/9 },
+    { imgixProfile: 'webproxy' }
 ) }}
 ```
 
