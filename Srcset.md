@@ -4,7 +4,7 @@ Please note that this is a fairly simple implementation of srcset, and only the 
 
 Also note that the srcset spec is not supported in all browsers. Retcon doesn't queue up any polyfills, so you're free to use whatever you want to ensure support in older browsers – I recommend [Picturefill](http://scottjehl.github.io/picturefill/).  
 
-**If you have the excellent [Imager plugin](https://github.com/aelvan/Imager-Craft) by [@aelvan](https://github.com/aelvan) installed (or its successor, [Imager X](https://github.com/spacecatninja/craft-imager-x)), Retcon will use that to transform your images (unless you for some reason don't want that, in which case you can turn it off in Retcon's settings.**
+**If you have the excellent [Imager plugin](https://github.com/aelvan/Imager-Craft) by [@aelvan](https://github.com/aelvan) installed (or its successor, [Imager X](https://github.com/spacecatninja/craft-imager-x)), Retcon will use that to transform your images.**
 
 _If you don't use Imager, please note that Retcon will **not** transform external images (Imager will, though!)._  
 
@@ -20,21 +20,7 @@ Also, see the docs for the [`retconTransform`](https://github.com/mmikkel/Retcon
     {width: 420},
     'someOtherTransform'
 ]) }}
-```
-```twig
-{{ entry.body|retcon('srcset', [
-    'yourNamedTransform',
-    {width: 420},
-    'someOtherTransform'
-]) }}
-```
-```twig
-{{ craft.retconHtml.srcset(entry.body, [
-    'yourNamedTransform',
-    {width: 420},
-    'someOtherTransform'
-]) }}
-```
+```  
 
 **Adding a `sizes` attribute**  
 
@@ -123,7 +109,7 @@ Set to `false` to prevent Retcon from replacing the `src` attribute with a base6
 ### Resources
 
 <https://responsiveimages.org/>  
-<https://github.com/aelvan/Imager-Craft#usage>  
+<https://imager-x.spacecat.ninja/overview.html>    
 <https://css-tricks.com/responsive-images-youre-just-changing-resolutions-use-srcset/>  
 <http://craftcms.com/docs/image-transforms>  
 <http://scottjehl.github.io/picturefill/>  
