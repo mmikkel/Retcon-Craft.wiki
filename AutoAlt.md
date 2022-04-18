@@ -6,12 +6,6 @@ _Without parameters (default options)_
 ```twig
 {{ entry.body | retconAutoAlt }}
 ```
-```twig
-{{ entry.body | retcon( 'autoAlt' ) }}
-```
-```twig
-{{ craft.retcon.autoAlt( entry.body ) }}
-```
 
 _With overwrite set to `true`_
 ```twig
