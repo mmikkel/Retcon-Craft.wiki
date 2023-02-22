@@ -20,6 +20,3 @@
 * [Change tag name or remove tags completely, retaining content](https://github.com/mmikkel/Retcon-Craft/wiki/Change)  
 * [Inject content](https://github.com/mmikkel/Retcon-Craft/wiki/Inject)   
 * [Remove empty nodes](https://github.com/mmikkel/Retcon-Craft/wiki/removeEmpty)  
-
-**Misc**  
-* [Replace strings with preg_replace](https://github.com/mmikkel/Retcon-Craft/wiki/Replace)  
