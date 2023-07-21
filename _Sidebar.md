@@ -2,8 +2,6 @@
 
 [Introduction, basic usage and settings](https://github.com/mmikkel/Retcon-Craft/wiki)  
 
-#### Features
-
 **Images**  
 * [Bulk transforms](https://github.com/mmikkel/Retcon-Craft/wiki/Transform)  
 * [Responsive images](https://github.com/mmikkel/Retcon-Craft/wiki/srcset)  
