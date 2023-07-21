@@ -9,6 +9,7 @@
 * [Responsive images](https://github.com/mmikkel/Retcon-Craft/wiki/srcset)  
 * [Lazy loading](https://github.com/mmikkel/Retcon-Craft/wiki/Lazy)  
 * [Add missing alt tags](https://github.com/mmikkel/Retcon-Craft/wiki/AutoAlt)  
+* [Add missing width and height attributes](https://github.com/mmikkel/Retcon-Craft/wiki/Dimensions)  
 
 **DOM manipulation**  
 * [Add, replace or remove attributes](https://github.com/mmikkel/Retcon-Craft/wiki/Attr)  
