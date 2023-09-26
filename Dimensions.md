@@ -5,11 +5,11 @@ Only local source images are supported.
 ## Usage/examples
 
 ```twig
-{{ entry.body | dimensions }}
+{{ entry.body | retconDimensions }}
 ```
 
 ```twig
-{{ entry.body | dimensions('figure img') }}
+{{ entry.body | retconDimensions('figure img') }}
 ```
 
 ## Parameters
