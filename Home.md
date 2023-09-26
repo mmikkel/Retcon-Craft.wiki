@@ -47,6 +47,9 @@ Apply an array of named or inline image transform to all images for responsive i
 **[lazy](https://github.com/mmikkel/Retcon-Craft/wiki/Lazy)**  
 Replaces the _src_ attribute of image tags with a transparent, 1x1 px base64 encoded gif, retaining the original source in a data attribute
 
+**[dimensions](https://github.com/mmikkel/Retcon-Craft/wiki/Dimensions)**  
+Adds `width` and `height` attributes to image nodes, if they are missing (and the image referenced in the image nodes' `src` attribute is a local image file). NEW  
+
 **[autoAlt](https://github.com/mmikkel/Retcon-Craft/wiki/AutoAlt)**  
 Adds filename as alternative text for images missing alt tags 
 
